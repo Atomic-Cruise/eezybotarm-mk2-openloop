@@ -1,0 +1,15 @@
+# PlatformIO: file build và cache
+.pio/
+
+# VS Code: cấu hình tạm / cục bộ
+.vscode/
+
+# Python: file biên dịch và môi trường ảo
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Claude Code: cấu hình cục bộ
+CLAUDE.local.md
+.claude/settings.local.json
