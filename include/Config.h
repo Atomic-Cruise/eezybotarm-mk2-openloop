@@ -128,7 +128,7 @@ const int8_t  HOMING_DIR[3]     = {-1, -1, -1};   // quay chiều âm tới côn
 // Mới = cũ * 5 / 4.5 -> cùng số xung, robot về đúng tư thế HOME như trước.
 // Khớp 2: công tắc ở θ2 = -90 - 43.3 = -133.3°. HOME θ2 đổi -90 -> -120 nên
 // offset = 43.3 - 30 = 13.3. Khớp 3 (θ2+θ3) vẫn = 0 nên giữ nguyên 22.2.
-const float   HOME_OFFSET_DEG[3]= {95.6f, 13.3f, 22.2f};  // góc quay lại
+const float   HOME_OFFSET_DEG[3]= {95.1f, 13.8f, 21.7f};  // góc quay lại
 const uint8_t HOMING_STAGES[2]  = {0b110, 0b001}; // bit i = khớp i+1
 const float   HOMING_SPEED_DEG  = 10.0f;          // tốc độ tìm công tắc
 const float   HOMING_RETURN_SPEED_DEG = 20.0f;    // tốc độ quay về HOME
